@@ -2,6 +2,12 @@
 
 [首页与下载 · Downloads](README.md)
 
+## 2026-12-06 · macOS [0.4.41](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.41)
+
+在豆包长对话中使用「复制最近回复」时，Parallel Desk 现在直接读取最后一条 AI 回复，减少重复读取历史消息的开销。
+
+When you copy the latest reply in a long Doubao chat, Parallel Desk now reads just that reply, avoiding repeated work on earlier messages.
+
 ## 2026-11-25 · macOS [0.4.40](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.40)
 
 连截时，Parallel Desk 会在本机逐张准备上传副本。完成连截后，图片按截图顺序一起上传。上传副本采用无损压缩，能减小文件时才使用压缩结果。桌面保存的仍是高清原图。
