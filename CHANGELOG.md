@@ -2,6 +2,12 @@
 
 [首页与下载 · Downloads](README.md#downloads)
 
+## 2026-12-08 · macOS [0.4.44](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.44)
+
+在 ChatGPT 中连续添加截图时，网页一接手上一张，Parallel Desk 就可以继续添加下一张，无需等待缩略图出现。窗口底部会显示「已交给网页 3/3 张」这样的进度。全部附件就绪后才会自动发送。如果网页报告上传失败，应用会停止自动发送，方便你补齐附件后手动发送。
+
+When adding several screenshots to ChatGPT, Parallel Desk can now pass along the next image as soon as the page handles the previous paste, even while its preview is still loading. The status line shows how many screenshots have been handed to the page. Automatic sending waits until every attachment is ready. If an upload fails, you can replace the failed attachment and send the message manually.
+
 ## 2026-12-08 · macOS [0.4.42](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.42)
 
 连续截图后，如果 ChatGPT 的附件框支持批量添加，Parallel Desk 会按顺序一次交入整组截图。网页仍可能逐张显示预览。开启自动发送后，应用会等所有附件就绪再发送。截图清晰度与上一版相同。
