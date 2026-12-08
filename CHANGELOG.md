@@ -2,6 +2,12 @@
 
 [首页与下载 · Downloads](README.md#downloads)
 
+## 2026-12-08 · macOS [0.4.42](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.42)
+
+连续截图后，如果 ChatGPT 的附件框支持批量添加，Parallel Desk 会按顺序一次交入整组截图。网页仍可能逐张显示预览。开启自动发送后，应用会等所有附件就绪再发送。截图清晰度与上一版相同。
+
+Parallel Desk can now hand several screenshots to ChatGPT in capture order in one step when its attachment field supports it. Previews may still appear one at a time. Automatic sending waits until every attachment is ready. Image quality stays the same.
+
 ## 2026-12-06 · macOS [0.4.41](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.41)
 
 在豆包长对话中使用「复制最新回答」时，应用只读取最后一条 AI 回复。

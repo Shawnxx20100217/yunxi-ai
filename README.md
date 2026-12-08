@@ -11,7 +11,7 @@ Send a screenshot or a selected passage to your AI and read its reply in a float
 
 | 系统 / System | 安装包 / Installer | 版本说明 / Release notes |
 | --- | --- | --- |
-| macOS 13+ · Apple silicon / Intel | [下载 Mac 安装包 · Installer ZIP](https://github.com/Shawnxx20100217/yunxi-ai/releases/download/v0.4.41/Parallel-Desk-0.4.41-macOS.zip) | [0.4.41](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.41) |
+| macOS 13+ · Apple silicon / Intel | [下载 Mac 安装包 · Installer ZIP](https://github.com/Shawnxx20100217/yunxi-ai/releases/download/v0.4.42/Parallel-Desk-0.4.42-macOS.zip) | [0.4.42](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.42) |
 | Windows 10 / 11 · x64 | [下载 Windows 安装器 · Installer EXE](https://github.com/Shawnxx20100217/yunxi-ai/releases/download/v0.4.30/ParallelDesk-Setup-0.4.30-x64.exe) · [ZIP](https://github.com/Shawnxx20100217/yunxi-ai/releases/download/v0.4.30/ParallelDesk-0.4.30-x64.zip) | [0.4.30](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.30) |
 
 Windows 版尚未使用 Authenticode 签名，可在 Windows 版本说明中核对下载文件的 SHA-256。<br>
