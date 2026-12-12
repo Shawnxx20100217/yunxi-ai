@@ -18,11 +18,15 @@
 
 ChatGPT、豆包默认在附件就绪后自动发送。想先检查图片或补充问题，可在设置里关闭「ChatGPT／豆包截图上传完成后自动发送」。Gemini、Grok、DeepSeek 需要在网页上手动发送。传输期间可以隐藏再打开窗口。
 
+在普通截图模式下，底部的「已交给网页 3/3 张 · 预览 1/3」表示网页已接手三张图，目前只显示了一张预览。全部附件就绪后才会发送。总耗时计到点击发送为止，包含网页等待时间，不含 AI 回复时间。
+
+想先检查附件时，点「停止发送」。网页可能继续上传已收到的图片，已发出的消息无法撤回。上传失败时，先检查草稿，只补缺少的附件，再手动发送。
+
 原图按日期和时间保存在桌面的 **Parallel Desk 截图** 文件夹，可从菜单栏选择「打开截图文件夹」。全屏截图上传时使用轻量副本。提交的内容会交给所选 AI 平台处理，请只截取有权分享的内容。
 
 ### 窗口与回复
 
-拖动窗口边缘可调整大小，工具栏的图钉控制置顶。设置中可调整网页缩放，也可开启右上角热区，移入一次切换一次窗口。
+拖动窗口边缘可调整大小，工具栏的图钉控制置顶。点右下角的百分比可切换紧凑小窗、阅读窗口，或还原上次位置和大小。找不到窗口时，从菜单栏选择「移回当前屏幕中央」。设置里可连续调节网页缩放，也可开启右上角热区，移入一次切换一次窗口。
 
 要手动复制一条回复，等生成结束，点工具栏的「复制最新回答」。ChatGPT 和豆包还可在截图后自动复制简短答案，或用标签显示选项字母。这两项功能需要开启截图自动发送，每次启动时默认关闭。自动复制会替换剪贴板内容。
 
@@ -48,11 +52,15 @@ ChatGPT、豆包默认在附件就绪后自动发送。想先检查图片或补�
 
 By default, ChatGPT and Doubao send once the attachments are ready. Turn off screenshot auto-send in Settings if you want to review the images or add a question first. With Gemini, Grok and DeepSeek, send from the provider’s chat. You can hide or reopen the window during an upload.
 
+In regular capture mode, **已交给网页 3/3 张 · 预览 1/3** means the page has received all three files and loaded one preview. Auto-send waits for all attachments. The elapsed time includes the wait for the page and ends at the send click, before the AI responds.
+
+Select **停止发送** to stop automatic sending and review the draft. Uploads already in progress may continue. Sent messages cannot be recalled. If an upload fails, replace only the missing attachments and send manually.
+
 Originals are saved with date-and-time filenames in **Parallel Desk 截图** on the Desktop. Choose **打开截图文件夹** in the menu bar to open it. Full-screen uploads use a lightweight copy. The selected AI provider processes what you submit, so capture only material you have permission to share.
 
 ### Window and replies
 
-Drag a window edge to resize it, or use the toolbar pin to keep it on top. Settings includes page zoom and an optional top-right hot corner. Enter the corner once to toggle the window.
+Drag a window edge to resize it, or use the toolbar pin to keep it on top. Click the percentage at the bottom right to switch layouts or restore the previous size and position. If the window is out of sight, choose **移回当前屏幕中央** in the menu bar to center it. Settings includes a page zoom slider and an optional top-right hot corner. Enter the corner once to toggle the window.
 
 To copy a reply manually, wait for it to finish and choose **复制最新回答** (Copy latest reply) in the toolbar. With screenshot auto-send enabled, ChatGPT and Doubao can also copy a short answer or show an answer letter after a capture. Both options start off each time you launch the app. Automatic copying replaces the clipboard contents.
 
@@ -75,6 +83,7 @@ To copy a reply manually, wait for it to finish and choose **复制最新回答*
 | ⌥ D | 将其他应用中选好的文字填入聊天框 | Insert text selected in another app |
 | ⌥ ⇧ S / ⌥ Return | 暂存一张全屏图 / 提交已暂存的一组 | Queue a full-screen capture / submit the queued batch |
 | ⌥ P / ⌥ A | 切换答案提示 / 再显示上次字母约 5 秒 | Toggle answer badges / show the last letter again for about 5 seconds |
+| ⌘ + / ⌘ − / ⌘ 0 | 小窗内放大网页、缩小网页或恢复 100% | Zoom in, zoom out or reset in the active window |
 | ⌥ B | 切换不透明和上次使用的透明度 | Toggle between opaque and the last transparency setting |
 | ⌥ E | 退出 Parallel Desk | Quit Parallel Desk |
 

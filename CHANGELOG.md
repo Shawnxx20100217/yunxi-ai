@@ -2,6 +2,12 @@
 
 [首页与下载 · Downloads](README.md#downloads)
 
+## 2026-12-12 · macOS [0.4.45](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.45)
+
+截图时，窗口底部会分别显示已交给网页的张数、已加载的预览数和等待时间。普通截图在自动发送前可点「停止发送」，方便先核对附件。点右下角的百分比，可在紧凑小窗和阅读窗口之间切换，或还原上次位置和大小。今后检查更新时，只有新版附带对应的 Mac 安装包才会提示必须更新。
+
+The status line now shows how many screenshots the page has received, how many previews have loaded and how long you’ve waited. Choose **停止发送** to review attachments before automatic sending. Click the percentage at the bottom right to switch between compact and reading layouts or restore the previous window size and position. The app now requires an update only when a newer release includes the matching Mac installer.
+
 ## 2026-12-08 · macOS [0.4.44](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.44)
 
 在 ChatGPT 中连续添加截图时，网页一接手上一张，Parallel Desk 就可以继续添加下一张，无需等待缩略图出现。窗口底部会显示「已交给网页 3/3 张」这样的进度。全部附件就绪后才会自动发送。如果网页报告上传失败，应用会停止自动发送，方便你补齐附件后手动发送。
