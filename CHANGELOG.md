@@ -2,6 +2,16 @@
 
 [首页与下载 · Downloads](README.md#downloads)
 
+## 2026-12-27 · macOS [0.4.47](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.47)
+
+小窗口也能一排看完最多 10 张暂存截图。工具栏按用途分组，按钮顺序和快捷键保持不变，网页可用高度不变。
+
+「连截」每次暂存一张。准备好后，点高亮的「一起发送」或「添加到聊天」。等待附件时，底栏的「停止发送」旁多了一个停止图标，方便找到。
+
+See up to 10 queued screenshots in one row, even in the smallest window. The toolbar groups related controls without changing their order, shortcuts or the space available for the webpage.
+
+Each click on **连截** queues one screenshot. When ready, choose the highlighted **一起发送** (send together) or **添加到聊天** (add to chat) button. A stop icon makes **停止发送** easier to find in the status bar while attachments load.
+
 ## 2026-12-27 · macOS [0.4.46](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.46)
 
 连续上传截图时切换 AI 平台，Parallel Desk 会停止添加这组剩余的图片。切回原平台后，新一组截图可以正常提交。已交给网页的附件可能还在原对话的草稿中，请先核对再补图。
