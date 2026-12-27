@@ -2,6 +2,16 @@
 
 [首页与下载 · Downloads](README.md#downloads)
 
+## 2026-12-27 · macOS [0.4.46](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.46)
+
+连续上传截图时切换 AI 平台，Parallel Desk 会停止添加这组剩余的图片。切回原平台后，新一组截图可以正常提交。已交给网页的附件可能还在原对话的草稿中，请先核对再补图。
+
+切换平台后，尚未提交的截图仍可移除或清空，回到原对话即可继续。读屏工具现在能读出「连截」「停止发送」和每张暂存截图的序号。
+
+Switching AI providers during a batch upload stops Parallel Desk from adding the remaining images. When you switch back, you can submit a new batch without waiting for the old one. Check the original draft before adding more images, as it may still contain attachments the page already received.
+
+You can remove or clear queued screenshots after switching providers. Return to the original chat to continue. Screen readers can now identify the batch capture and stop buttons and announce each queued image’s position.
+
 ## 2026-12-12 · macOS [0.4.45](https://github.com/Shawnxx20100217/yunxi-ai/releases/tag/v0.4.45)
 
 截图时，窗口底部会分别显示已交给网页的张数、已加载的预览数和等待时间。普通截图在自动发送前可点「停止发送」，方便先核对附件。点右下角的百分比，可在紧凑小窗和阅读窗口之间切换，或还原上次位置和大小。今后检查更新时，只有新版附带对应的 Mac 安装包才会提示必须更新。

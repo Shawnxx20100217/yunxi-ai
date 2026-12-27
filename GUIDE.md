@@ -16,6 +16,8 @@
 - **几张图发在同一条消息里**　一直按住 ⌥，每翻到要截的位置就按一次 S，最后松开 ⌥。每组最多 10 张。
 - **鼠标侧键**　在设置中开启「鼠标侧键全屏截图」，录入侧键后关闭设置窗口。「按住滚动，松开发送」模式下，按住截第一张，滚动后停约半秒补拍，松开提交。「截图键＋发送键」模式下，用一个键逐张暂存，另一个键提交整组。
 
+暂存期间，点缩略图可移除单张，剩下的图片会按原顺序重新编号。切换 AI 平台后，暂存栏仍可编辑。回到原平台的原对话可继续添加或提交。点「清空」只清除暂存，桌面原图会保留。
+
 ChatGPT、豆包默认在附件就绪后自动发送。想先检查图片或补充问题，可在设置里关闭「ChatGPT／豆包截图上传完成后自动发送」。Gemini、Grok、DeepSeek 需要在网页上手动发送。传输期间可以隐藏再打开窗口。
 
 在普通截图模式下，底部的「已交给网页 3/3 张 · 预览 1/3」表示网页已接手三张图，目前只显示了一张预览。全部附件就绪后才会发送。总耗时计到点击发送为止，包含网页等待时间，不含 AI 回复时间。
@@ -49,6 +51,8 @@ ChatGPT、豆包默认在附件就绪后自动发送。想先检查图片或补�
 - **One screenshot** — Move the pointer to the display you want to capture. Press ⌥ S, then release ⌥. To capture a region, press ⌥ I.
 - **Several images in one message** — Keep ⌥ held down and press S for each capture. Release ⌥ after the last one. A batch holds up to 10 images.
 - **Mouse side buttons** — Enable side-button capture in Settings, record your button and close Settings. In hold-and-scroll mode, hold for the first capture, scroll and pause for about half a second for each additional capture, then release to submit. In two-button mode, one button captures each image and the other submits the batch.
+
+Click a thumbnail to remove it from the batch. The remaining images keep their order and are renumbered. After switching providers, you can still edit the batch. Return to the original chat and provider to add or submit images. **清空** clears the batch and keeps the originals on your Desktop.
 
 By default, ChatGPT and Doubao send once the attachments are ready. Turn off screenshot auto-send in Settings if you want to review the images or add a question first. With Gemini, Grok and DeepSeek, send from the provider’s chat. You can hide or reopen the window during an upload.
 
